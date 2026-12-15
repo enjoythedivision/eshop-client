@@ -20,12 +20,10 @@ export default function OrderStatus() {
             Order ID: <strong>{state.orderId}</strong>
           </p>
         )}
-        <Link className="view-all" to="/products">
-          Continue shopping
-        </Link>
-        <Link className="order-status-home" to="/">
-          Back to home
-        </Link>
+        <div className="order-status-actions">
+          <Link to="/products">Continue shopping</Link>
+          <Link to="/">Back to home</Link>
+        </div>
       </div>
     </main>
   );

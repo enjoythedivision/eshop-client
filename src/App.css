@@ -887,10 +887,16 @@ h1 {
   color: var(--color-text);
 }
 
-.order-status-home {
-  display: inline-block;
+.order-status-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--space-2);
   margin-top: var(--space-3);
-  font-size: 0.875rem;
+}
+
+.order-status-actions a {
+  width: 9rem;
 }
 
 @media (max-width: 48rem) {
