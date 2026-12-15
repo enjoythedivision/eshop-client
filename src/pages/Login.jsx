@@ -58,9 +58,21 @@ export default function Login({ setUser }) {
 
   return (
     <main className="auth-page container" id="main" tabIndex={-1}>
-      <section className="auth-panel" aria-labelledby="login-title">
+      <section className="auth-panel login-panel" aria-labelledby="login-title">
         <h1 id="login-title">Welcome back.</h1>
         <p className="auth-description">Sign in to your E-shop account.</p>
+        <div className="demo-accounts">
+          <div className="auth-message">
+            <strong>Demo customer</strong>
+            <div>Email: <code>user@eshop.demo</code></div>
+            <div>Password: <code>User123!</code></div>
+          </div>
+          <div className="auth-message">
+            <strong>Demo admin</strong>
+            <div>Email: <code>admin@eshop.demo</code></div>
+            <div>Password: <code>DemoAdmin2026!</code></div>
+          </div>
+        </div>
 
         {location.state?.registrationSuccess && (
           <p className="auth-message auth-success" role="status">

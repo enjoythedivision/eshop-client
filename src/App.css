@@ -930,6 +930,16 @@ h1 {
   line-height: 1.6;
 }
 
+.login-panel .auth-description {
+  margin: 0.5rem 0 1.25rem;
+}
+
+.demo-accounts {
+  display: grid;
+  gap: 0.75rem;
+  margin-bottom: 1.25rem;
+}
+
 .auth-form {
   display: flex;
   flex-direction: column;

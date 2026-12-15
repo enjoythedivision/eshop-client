@@ -4,6 +4,15 @@ A React frontend for a vinyl record shop, built as a full-stack portfolio projec
 
 [Hosted client](https://e-shop-client-six.vercel.app) · [Backend repository](https://github.com/enjoythedivision/EShopAPI)
 
+## Demo accounts
+
+Use the [hosted login page](https://e-shop-client-six.vercel.app/login) with either account.
+
+| Role | Email | Password |
+| --- | --- | --- |
+| Customer | `user@eshop.demo` | `User123!` |
+| Admin | `admin@eshop.demo` | `DemoAdmin2026!` |
+
 ## Features
 
 - Browse records, view product details, filter by category and sort by price.
