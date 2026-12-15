@@ -1014,8 +1014,6 @@ h1 {
 
 .auth-switch {
   margin: 1.75rem 0 0;
-  padding-top: 1.5rem;
-  border-top: 1px solid var(--color-line);
   color: var(--color-muted);
   font-size: 0.875rem;
   line-height: 1.8;
