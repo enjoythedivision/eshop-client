@@ -170,19 +170,6 @@
   background: var(--color-accent);
 }
 
-.home-hero-photo {
-  min-width: 0;
-  margin: 0;
-}
-
-.home-hero-photo img {
-  display: block;
-  width: 100%;
-  height: auto;
-  aspect-ratio: 3 / 2;
-  object-fit: cover;
-}
-
 .home-collection-heading {
   display: flex;
   align-items: baseline;
@@ -879,18 +866,6 @@ h1 {
 .order-status-content {
   width: 100%;
   max-width: 36rem;
-}
-
-.order-status-icon {
-  display: grid;
-  place-items: center;
-  width: 4rem;
-  height: 4rem;
-  margin: 0 auto var(--space-4);
-  border: 1px solid var(--color-line);
-  border-radius: 50%;
-  background: var(--color-paper);
-  font-size: 2rem;
 }
 
 .order-status h1 {

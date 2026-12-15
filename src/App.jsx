@@ -52,7 +52,6 @@ export default function App() {
       try {
 
         const response = await fetch(`${API_BASE_URL}/auth/me`, {
-          method: "GET",
           headers: {
             Authorization: `Bearer ${token}`,
           },

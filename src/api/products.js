@@ -2,9 +2,7 @@ import { checkSession } from "./checkSession";
 import { API_BASE_URL } from "./client";
 
 export async function getProducts() {
-  const response = await fetch(`${API_BASE_URL}/products`, {
-    method: "GET",
-  });
+  const response = await fetch(`${API_BASE_URL}/products`);
 
   if (!response.ok) {
     const message = await response.text();
@@ -15,9 +13,7 @@ export async function getProducts() {
 }
 
 export async function getProduct(id) {
-  const response = await fetch(`${API_BASE_URL}/products/${encodeURIComponent(id)}`, {
-    method: "GET",
-  });
+  const response = await fetch(`${API_BASE_URL}/products/${encodeURIComponent(id)}`);
 
   if (!response.ok) {
     const message = await response.text();
@@ -28,9 +24,7 @@ export async function getProduct(id) {
 }
 
 export async function getProductsByCategory(category) {
-  const response = await fetch(`${API_BASE_URL}/products/category/${encodeURIComponent(category)}`, {
-    method: "GET",
-  });
+  const response = await fetch(`${API_BASE_URL}/products/category/${encodeURIComponent(category)}`);
 
   if (!response.ok) {
     const message = await response.text();
