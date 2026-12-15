@@ -9,6 +9,11 @@ export default function Login({ setUser }) {
   const navigate = useNavigate();
   const location = useLocation();
 
+  function fillDemo(email, password) {
+    setFormData({ email, password });
+    setError("");
+  }
+
   async function handleSubmit(e) {
     e.preventDefault();
     if (isSubmitting) return;
@@ -62,16 +67,20 @@ export default function Login({ setUser }) {
         <h1 id="login-title">Welcome back.</h1>
         <p className="auth-description">Sign in to your E-shop account.</p>
         <div className="demo-accounts">
-          <div className="auth-message">
-            <strong>Demo customer</strong>
-            <div>Email: <code>user@eshop.demo</code></div>
-            <div>Password: <code>User123!</code></div>
-          </div>
-          <div className="auth-message">
-            <strong>Demo admin</strong>
-            <div>Email: <code>admin@eshop.demo</code></div>
-            <div>Password: <code>DemoAdmin2026!</code></div>
-          </div>
+          <button
+            type="button"
+            disabled={isSubmitting}
+            onClick={() => fillDemo("user@eshop.demo", "User123!")}
+          >
+            Try as Customer
+          </button>
+          <button
+            type="button"
+            disabled={isSubmitting}
+            onClick={() => fillDemo("admin@eshop.demo", "DemoAdmin2026!")}
+          >
+            Try as Admin
+          </button>
         </div>
 
         {location.state?.registrationSuccess && (

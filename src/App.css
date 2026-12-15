@@ -936,8 +936,26 @@ h1 {
 
 .demo-accounts {
   display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 10rem), 1fr));
   gap: 0.75rem;
   margin-bottom: 1.25rem;
+}
+
+.demo-accounts button {
+  padding: 0.75rem 0.5rem;
+  border: 1px solid var(--color-line);
+  border-radius: 0.25rem;
+  background: var(--color-background);
+  color: var(--color-text);
+  font-size: 0.875rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.demo-accounts button:hover:not(:disabled),
+.demo-accounts button:focus-visible {
+  border-color: var(--color-accent);
+  color: var(--color-accent);
 }
 
 .auth-form {
@@ -1034,6 +1052,7 @@ h1 {
   color: #9e2234;
 }
 
+.demo-accounts button:disabled,
 .auth-submit:disabled {
   opacity: 0.55;
   cursor: not-allowed;
